@@ -1,0 +1,6 @@
+{
+  "name": "google-drive-no-auto-download",
+  "version": "1.0.0",
+  "description": "Stops Google Drive from automatically downloading content.",
+  "type": "module"
+}
