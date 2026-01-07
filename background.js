@@ -11,10 +11,12 @@ chrome.webRequest.onBeforeRequest.addListener(
             return {
                 redirectUrl: redirectUrl
             }
-        }
+        } else {
+			console.log("Warning: Request intercepted but URL is incorrect.");
+		}
     },
     {
-        urls: ["<all_urls>"],
+		urls: ["*://drive.google.com/uc*"],
         types: ["main_frame", "sub_frame", "other"]
     },
     ["blocking"]
