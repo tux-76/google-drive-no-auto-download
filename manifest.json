@@ -3,7 +3,7 @@
 
   "name": "Google Drive No Auto Download",
   "description": "Stop Google Drive from automatically downloading content from a download link.",
-  "version": "1.0.1",
+  "version": "1.0.2",
 
   "author": "Jonas Blackwood",
   "homepage_url": "https://github.com/tux-76/google-drive-no-auto-download",
