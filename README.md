@@ -2,7 +2,7 @@
 Keeps Google Drive from automatically downloading from Google Drive download links. This extension allows the user to view the item in Google Drive before downloading.
 
 ## Supported Browsers:
-- Firefox (**MUST BE ONE OF THE FOLLOWING VERSIONS:** ESR, Developer Edition, or Nightly)
+- Firefox (**VERSIONS:** ESR, Developer Edition, or Nightly)
 
 ## Installation
 ### Install from Release
@@ -20,7 +20,4 @@ Keeps Google Drive from automatically downloading from Google Drive download lin
 6. Open `google_drive_no_auto_download-X.X.X.zip` found in in the new `web-ext-artifacts` directory
 
 ## Use
-Takes effect immediately. When needed, disable the extension from `about:addons`.
-
-## To Add
-- Fix download link not being intercepted when there is a change of URL option order.
+Takes effect immediately. If needed, disable the extension from `about:addons`.
