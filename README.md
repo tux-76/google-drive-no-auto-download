@@ -21,5 +21,7 @@ Keeps Google Drive from automatically downloading from Google Drive download lin
 4. Open `about:addons` > Settings Icon > "Install Add-on from File" in your Firefox browser
 5. Open `google_drive_no_auto_download-X.X.X.zip`
 
-## Use
-Takes effect immediately. If needed, disable the extension from `about:addons`.
+## About
+*This project was made **with** the assistance of AI Tools, including ChatGPT.*
+- Author: tux76 (Jonas Blackwood)
+- Date: 1-25-2026
